@@ -1,0 +1,200 @@
+.container-fluid {
+  margin: 0;
+  /* height: 100%; */
+  height: fit-content;
+  border: 1px solid #ddd;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.container {
+  margin: 140px 0 50px 0;
+}
+.img-icon {
+  width: 8rem;
+  height: 5rem;
+  margin: 40px;
+}
+.btn-dev {
+  padding: 20px !important;
+  margin-left: -7px !important;
+  margin-top: -4px;
+  background-color: rgba(6, 112, 169, 0.888) !important;
+}
+.form-control {
+  margin-top: 30px;
+  border: none !important;
+  box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.2);
+  display: inline-flex !important;
+  width: 60% !important;
+}
+.dev-design {
+  background-color: rgba(255, 255, 255, 0.888) !important;
+  opacity: 0.9;
+  margin: 0;
+  border-radius: 15px 0 0 15px;
+  position: relative;
+}
+.adress {
+  position: absolute;
+  bottom: 20px;
+}
+.card {
+  height: 8rem !important;
+  padding: 10px !important;
+  margin-top: 25px;
+  border: none !important;
+  border-radius: 20px !important;
+}
+.img {
+  height: 4rem;
+  width: 4rem;
+  padding: 10px 0 10px 0;
+}
+.card-des {
+  background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+  padding: 15px;
+  border-radius: 10px;
+  margin: 10px;
+  color: #333;
+}
+.cards {
+  gap: 40px;
+}
+
+.hour-card {
+  background: linear-gradient(135deg, #d4d7de 0%, #e4e8e88a 100%);
+  color: black;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.hour-card img {
+  width: 40px;
+  height: 30px;
+  margin: 0;
+}
+.contain {
+    border-radius: 0 15px 15px 0;
+}
+.cards-week {
+  justify-content: space-around;
+  margin-top: 60px !important;
+}
+.card-week {
+  background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+  padding: 10px;
+  border-radius: 10px;
+  color: #333;
+  text-align: center;
+}
+.today-nav {
+  position: relative;
+  display: inline-block; /* ensures underline matches text width */
+  padding: 5px 0;
+  text-decoration: none;
+  color: black;
+  font-size: 1.2rem;
+}
+
+.today-nav::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0; /* sits at bottom of text */
+  width: 100%;
+  height: 2px; /* thickness of line */
+  background-color: black;
+  transform: scaleX(0); /* hidden initially */
+  transform-origin: center; /* starts from middle */
+  transition: transform 0.3s ease;
+}
+
+.today-nav:hover::after {
+  transform: scaleX(1); /* expands to full width */
+}
+
+.week-nav {
+  position: relative;
+  display: inline-block; /* ensures underline matches text width */
+  padding: 5px 0;
+  text-decoration: none;
+  color: black;
+  margin-left: 10px;
+  font-size: 1.2rem;
+}
+.week-nav::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0; /* sits at bottom of text */
+  width: 100%;
+  height: 2px; /* thickness of line */
+  background-color: black;
+  transform: scaleX(0); /* hidden initially */
+  transform-origin: center; /* starts from middle */
+  transition: transform 0.3s ease;
+}
+.week-nav:hover::after {
+  transform: scaleX(1); /* expands to full width */
+}
+
+.btn-nav {
+  border: none;
+  border-radius: 50%;
+  padding: 10px 15px 10px 15px;
+  font-weight: bold;
+}
+.btn-nav:hover {
+  background-color: #100e0e;
+  color: white;
+}
+
+@media screen and (max-width : 768px) {
+  .form-control {
+    width: 25% !important;
+    font-size: 1rem;
+  }
+  .contain {
+    border-radius: 10px;
+    /* margin-top: 10px; */
+    gap: 10px;
+  }
+  .dev-design {
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+  .card-week {
+    margin: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  /* .m4 {
+    margin: 10px 0;
+  } */
+   div.hour-card {
+    width: 90%;
+   }
+
+   @media  screen and (max-width : 320px) {
+    .form-control {
+      width: 70% !important;
+    }
+    .text-design {
+      /* border: 1px solid red; */
+      width: 50%;
+      justify-self: self-end;
+    }
+    .dev-design{
+      height: 90vh;
+    }
+    .medium {
+      width: 50% !important;
+      font-size: 1rem;
+    }
+    .week-nav,
+    .today-nav {
+      font-size: 0.9rem;
+    }
+   }
+}
